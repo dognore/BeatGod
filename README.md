@@ -2,6 +2,8 @@
 
 **A turn-based rhythm RPG built entirely in Verilog on the Digilent Nexys A7-100T FPGA.**
 
+![Gameplay](preview/gameplay.gif)
+
 Block the Beat God's arrows on the beat, Undertale-style, then strike back with a Pokémon-style skill menu.
 There's no CPU and no soft-core: every frame, beat and hit judgment is hardware logic driving a 640×480 VGA display.
 
