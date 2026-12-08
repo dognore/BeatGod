@@ -255,18 +255,6 @@ python gen_gfx.py        # rewrites src/gfx_*.vh, src/text_overlay.v and preview
 
 ---
 
-## Team
-
-CPE222 Digital Electronics, Group 17
-
-| Member | Student ID | Role |
-|---|---|---|
-| _Name_ | _ID_ | _e.g. Boss Turn / timing logic_ |
-| _Name_ | _ID_ | _e.g. Graphics / renderer_ |
-| _Name_ | _ID_ | _e.g. Battle system / skills_ |
-| _Name_ | _ID_ | _e.g. Report / video_ |
-| _Name_ | _ID_ | _e.g. Testing / integration_ |
-
 ## Acknowledgements
 - Inspired by the battle systems of *Undertale*, *Deltarune* and *Pokémon*. All art, text and code in this repository are original.
 - Board pinout follows Digilent's Nexys A7 master constraints file.
