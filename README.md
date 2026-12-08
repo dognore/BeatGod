@@ -148,6 +148,9 @@ stateDiagram-v2
     LOSE --> MENU: BTNC
 ```
 <p align="center">
+  <img src="preview/overall_diagram.png" width="45%" alt="Overall Diagram">
+</p>
+<p align="center">
   <img src="preview/engine_diagram.png" width="45%" alt="Engine Diagram">
   <img src="preview/top_module_diagram.png" width="45%" alt="Top Module Diagram">
 </p>
