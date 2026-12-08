@@ -147,6 +147,10 @@ stateDiagram-v2
     WIN --> MENU: BTNC
     LOSE --> MENU: BTNC
 ```
+<p align="center">
+  <img src="preview/engine_diagram.png" width="45%" alt="Engine Diagram">
+  <img src="preview/top_module_diagram.png" width="45%" alt="Top Module Diagram">
+</p>
 
 **Design notes**
 - Everything runs on the 100 MHz clock. VGA uses a 25 MHz *pixel enable* instead of a second clock domain, and the colour output gets a 4-cycle multicycle constraint.
