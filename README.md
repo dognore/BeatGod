@@ -261,7 +261,20 @@ python gen_gfx.py        # rewrites src/gfx_*.vh, src/text_overlay.v and preview
 | ![Game Over](preview/6_game_over.png) Game Over | |
 
 *Previews are rendered by `tools/preview_render.py`, a Python mirror of the Verilog renderer. Run `tb_screens` for images straight from the RTL.*
+them.)
 
+---
+
+## Team
+CPE222 Digital Electronics, Group 17, KMUTT (Semester 1/2026)
+
+| Member | Student ID |
+|---|---|
+| Natthakorn Angkunwatthana | 68070503419 |
+| Peerawat Boonyaprasit | 68070503445 |
+| Phuwanat Kraisit | 68070503448 |
+| Supakorn Polphichai | 68070503457 |
+| Thiti Hongkittiyanont | 68070503488 |
 ---
 
 ## Acknowledgements
